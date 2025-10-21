@@ -11,4 +11,5 @@ app.get('/health', (_req, res) => {
   res.status(200).json({ status: 'ok' });
 });
 
-app.listen(PORT, () => console.log(`App listening on port ${PORT}`));
+app.listen(PORT, "0.0.0.0", () => console.log(`App listening on port ${PORT}`));
+
